@@ -1,0 +1,6 @@
+allowBuilds:
+  cbor-extract: false
+  sharp: false
+  unrs-resolver: false
+minimumReleaseAgeExclude:
+  - '@eriicafes/workflow-native@0.4.0'

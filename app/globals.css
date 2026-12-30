@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --radius: 0.875rem;
+  --background: light-dark(#e6eff1, #0a1e25);
+  --foreground: light-dark(#0c2a33, #e6f1f3);
+  --card: light-dark(#ffffff, #12303a);
+  --card-foreground: var(--foreground);
+  --primary: light-dark(#006580, #6fd0ea);
+  --primary-foreground: light-dark(#ffffff, #0a1e25);
+  --accent: light-dark(#ebf3f5, #1a3b46);
+  --accent-foreground: var(--foreground);
+  --muted-foreground: light-dark(#4c666e, #9db6bd);
+  --border: light-dark(#c3d3d7, #27464f);
+  --input: var(--border);
+  --ring: var(--primary);
+  --destructive: light-dark(#b5311c, #ff9d8a);
+  --success: light-dark(#17704a, #6fd9a6);
+}
+
+@theme inline {
+  --font-sans: var(--font-bricolage), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --radius-lg: calc(var(--radius) - 4px);
+  --radius-xl: var(--radius);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+}
+
+@theme {
+  /* Packing tape and printed ink, the same in both themes. */
+  --color-tape: #ffc233;
+  --color-ink: #0c2a33;
+  --color-stamp: #b5311c;
+
+  --animate-arrive: arrive 250ms ease-out;
+  --animate-beacon: beacon 1.6s ease-out infinite;
+
+  @keyframes arrive {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+  }
+
+  @keyframes beacon {
+    from {
+      box-shadow: 0 0 0 0 rgb(255 194 51 / 0.7);
+    }
+    to {
+      box-shadow: 0 0 0 0.75rem transparent;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground;
+  }
+
+  button:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
