@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { type SubmitEvent, useState } from "react";
+import { type SubmitEvent, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { request } from "@/lib/api";
@@ -9,22 +9,22 @@ import { request } from "@/lib/api";
 export function OrderForm({ item }: { item: string }) {
   const router = useRouter();
   const [error, setError] = useState<string>();
-  const [placing, setPlacing] = useState(false);
+  const [placing, startPlacing] = useTransition();
 
-  async function placeOrder(event: SubmitEvent<HTMLFormElement>) {
+  function placeOrder(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     const quantity = Number(new FormData(event.currentTarget).get("quantity"));
     setError(undefined);
-    setPlacing(true);
-    try {
-      const order = await request<{ id: string }>("POST", "/api/orders", {
-        body: { item, quantity },
-      });
-      router.push(`/orders/${order.id}`);
-    } catch (error) {
-      setError(error instanceof Error ? error.message : String(error));
-      setPlacing(false);
-    }
+    startPlacing(async () => {
+      try {
+        const order = await request<{ id: string }>("POST", "/api/orders", {
+          body: { item, quantity },
+        });
+        router.push(`/orders/${order.id}`);
+      } catch (error) {
+        setError(error instanceof Error ? error.message : String(error));
+      }
+    });
   }
 
   return (
