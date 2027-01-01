@@ -4,10 +4,10 @@ github.com/coder/websocket v1.8.14 h1:9L0p0iKiNOibykf283eHkKUHHrpG7f65OE3BhhO7v9
 github.com/coder/websocket v1.8.14/go.mod h1:NX3SzP+inril6yawo5CQXx8+fk145lPDC6pumgx0mVg=
 github.com/eriicafes/go-dev v0.3.0 h1:Qxas+DFqJqZN7QBVztWq++xqhFWP7E6EwpScBAr9aTo=
 github.com/eriicafes/go-dev v0.3.0/go.mod h1:eE3uJlyIVYx5XrWWkgK2dEZFWkUbOiwiuxg05UTuIUM=
-github.com/eriicafes/go-workflow v0.15.0 h1:YEHf9Z47NxrlJAuiRtjWTHt83v12/tIjo993VaLMSgY=
-github.com/eriicafes/go-workflow v0.15.0/go.mod h1:39EV0Ocvq4pwTTfBtFyTC25IeAk3fFK0+MKaREWINGw=
-github.com/eriicafes/workflow-sdk-native/go v0.5.0 h1:bfSob0EZYgb9DM5ZE0QRKmCzAArKgiH8W3GuBPuZ07E=
-github.com/eriicafes/workflow-sdk-native/go v0.5.0/go.mod h1:aobPx5OK2teojcX82AJeplQdi3QAmceEGqT1KKwg8wo=
+github.com/eriicafes/go-workflow v0.15.1 h1:auO9H/UkW2ajQkw2hLx1aIpNlGke6RpjtU7ijeL/EDY=
+github.com/eriicafes/go-workflow v0.15.1/go.mod h1:k/of1qva5JwyGjtoaWjUrA+fkSIKPGIS4NxSP8nXnqM=
+github.com/eriicafes/workflow-sdk-native/go v0.5.1 h1:65H1mJhx9jM55KopHakccOqVOR917x4EXb3KkCKYd38=
+github.com/eriicafes/workflow-sdk-native/go v0.5.1/go.mod h1:aobPx5OK2teojcX82AJeplQdi3QAmceEGqT1KKwg8wo=
 github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6uWE=
 github.com/fxamacker/cbor/v2 v2.10.0/go.mod h1:uSwlToFuT9BZAKRxxVm3qQC8DR4tlWl7D6pf20iRYH4=
 github.com/go-logr/logr v1.2.2/go.mod h1:jdQByPbusPIv2/zmleS9BjJVeZ6kBagPoEUsqbVz/1A=
